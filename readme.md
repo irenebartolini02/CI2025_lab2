@@ -1,4 +1,4 @@
-# TSP - Lab2 (brief description)
+# TSP - Lab2 
 
 - I implemented two greedy functions for population generation and two versions of an evolutionary algorithm to solve the circular path problem (TSP).
 - Both solutions are based on an evolutionary algorithm characterized by:
@@ -35,4 +35,4 @@
 - Works similarly to the crossover in Solution 1.
 
 ## Comment
-- I tested both solutions on GN problems and observed they perform similarly on small instances, but on larger problems the first solution is significantly more efficient.
+- I tested both solutions on G_n problems and observed they perform similarly on small instances, but on larger problems the first solution is significantly more efficient.
